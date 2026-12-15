@@ -1,0 +1,14 @@
+<p>apicalling works!</p>
+<div style="padding: 20px;">
+  <h2>API Data Demo (Users List)</h2>
+
+  @if (isLoading) {
+    <p>Loading data from API...</p>
+  } @else {
+    <ul>
+      @for (user of users; track user.id) {
+        <li><strong>{{ user.name }}</strong> ({{ user.email }})</li>
+      }
+    </ul>
+  }
+</div>
